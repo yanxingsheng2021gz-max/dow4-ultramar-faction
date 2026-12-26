@@ -1,0 +1,22 @@
+# Build & packaging outputs
+bin/
+obj/
+packages/
+outputs/
+*.dll
+*.pdb
+*.zip
+
+# BepInEx / local runtime artifacts
+*.log
+*.bak
+*.sqlite
+*.db
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db

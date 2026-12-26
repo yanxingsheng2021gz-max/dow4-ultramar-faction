@@ -1,0 +1,56 @@
+{
+  "schema": 2,
+  "id": "ultramar-five-hundred-worlds",
+  "name": "Ultramarines - Five Hundred Worlds",
+  "version": "2.0.5",
+  "modkit": ">=0.5.0",
+  "gameBuilds": [
+    "7153.120364"
+  ],
+  "requires": [
+    "addFaction",
+    "structureUpgradeSlots"
+  ],
+  "ops": [
+    {
+      "op": "addFaction",
+      "id": "ultramarines",
+      "name": "Ultramarines",
+      "value": 7,
+      "baseFaction": "SpaceMarine",
+      "icon": "ultramarines-icon.png",
+      "armyPainter": "ultramarines",
+      "heroes": [
+        "unit_um_calgar",
+        "unit_um_tigurius"
+      ]
+    },
+    {
+      "op": "cloneStructure",
+      "faction": "ultramarines",
+      "structure": "bdg_um_hq_s1",
+      "template": "bdg_spm_hq_s1",
+      "inheritUpgradeSlots": false
+    },
+    {
+      "op": "startingStructureOverride",
+      "faction": "ultramarines",
+      "template": "bdg_spm_hq_s1",
+      "structure": "bdg_um_hq_s1"
+    },
+    {
+      "op": "setText",
+      "texts": {
+        "unit_um_calgar_name": "Marneus Calgar",
+        "unit_um_calgar_role": "Chapter Master",
+        "unit_um_calgar_description": "Commands the Ultramarines in Terminator armour.",
+        "unit_um_tigurius_name": "Chief Librarian Tigurius",
+        "unit_um_tigurius_role": "Chief Librarian",
+        "unit_um_tigurius_description": "Uses psychic attacks and shields to support the line.",
+        "bdg_um_hq_s1_name": "Fortress of Hera",
+        "bdg_um_hq_s1_role": "Headquarters",
+        "bdg_um_hq_s1_description": "The Ultramarines use the Space Marine production and research tree."
+      }
+    }
+  ]
+}

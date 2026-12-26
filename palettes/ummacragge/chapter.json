@@ -1,0 +1,173 @@
+{
+  "id": "ummacragge",
+  "display_name": "UM Macragge",
+  "display_order": 746,
+  "pattern": "default",
+  "decal_scale": 0.9,
+  "decal_colors_count": 2,
+  "decal_colors": [
+    "#102B67FF",
+    "#DC172BFF",
+    "#00000000",
+    "#00000000"
+  ],
+  "primary": {
+    "color": "#0B2559FF",
+    "metallic": 0.36,
+    "smoothness": 0.62,
+    "emissive": 0
+  },
+  "secondary": {
+    "color": "#ECE8DFFF",
+    "metallic": 0.32,
+    "smoothness": 0.6,
+    "emissive": 0
+  },
+  "shoulder_right": {
+    "color": "#ECE8DFFF",
+    "metallic": 0.16,
+    "smoothness": 0.54,
+    "emissive": 0
+  },
+  "helmet": {
+    "color": "#ECE8DFFF",
+    "metallic": 0.18,
+    "smoothness": 0.54,
+    "emissive": 0
+  },
+  "tertiary": {
+    "color": "#A61C29FF",
+    "metallic": 0.2,
+    "smoothness": 0.34,
+    "emissive": 0
+  },
+  "trim": {
+    "color": "#D8AE5EFF",
+    "metallic": 0.95,
+    "smoothness": 0.78,
+    "emissive": 0
+  },
+  "emblem": {
+    "color": "#DDB364FF",
+    "metallic": 0.95,
+    "smoothness": 0.8,
+    "emissive": 0
+  },
+  "eyes": {
+    "color": "#E8261BFF",
+    "metallic": 0,
+    "smoothness": 0.8,
+    "emissive": 0.62
+  },
+  "cloth": {
+    "color": "#A61C29FF",
+    "metallic": 0,
+    "smoothness": 0.05,
+    "emissive": 0
+  },
+  "secondary_cloth": {
+    "color": "#66111CFF",
+    "metallic": 0,
+    "smoothness": 0.06,
+    "emissive": 0
+  },
+  "materials": {
+    "HelmetSergeant": {
+      "color": "#ECE8DFFF",
+      "metallic": 0.12,
+      "smoothness": 0.38,
+      "emissive": 0
+    },
+    "VeteranHelmet": {
+      "color": "#ECE8DFFF",
+      "metallic": 0.12,
+      "smoothness": 0.38,
+      "emissive": 0
+    },
+    "VeteranHelmetSergeant": {
+      "color": "#ECE8DFFF",
+      "metallic": 0.12,
+      "smoothness": 0.38,
+      "emissive": 0
+    },
+    "EyesSergeant": {
+      "color": "#E8261BFF",
+      "metallic": 0,
+      "smoothness": 0.8,
+      "emissive": 0.62
+    },
+    "Visor": {
+      "color": "#CC241EFF",
+      "metallic": 0,
+      "smoothness": 0.74,
+      "emissive": 0.42
+    },
+    "Gold": {
+      "color": "#D8AE5EFF",
+      "metallic": 0.95,
+      "smoothness": 0.78,
+      "emissive": 0
+    },
+    "Brass": {
+      "color": "#A97D38FF",
+      "metallic": 0.8,
+      "smoothness": 0.36,
+      "emissive": 0
+    },
+    "WhitePaint": "#ECE8DFFF",
+    "BaseMetal": {
+      "color": "#767982FF",
+      "metallic": 0.74,
+      "smoothness": 0.32,
+      "emissive": 0
+    },
+    "GunMetal": {
+      "color": "#3F485AFF",
+      "metallic": 0.78,
+      "smoothness": 0.28,
+      "emissive": 0
+    },
+    "BlackGunMetal": {
+      "color": "#1E212BFF",
+      "metallic": 0.72,
+      "smoothness": 0.25,
+      "emissive": 0
+    },
+    "Plasma": {
+      "color": "#5AD8FFFF",
+      "metallic": 0,
+      "smoothness": 0.78,
+      "emissive": 0.9
+    },
+    "Bronze": {
+      "color": "#865D34FF",
+      "metallic": 0.78,
+      "smoothness": 0.32,
+      "emissive": 0
+    },
+    "Leather": {
+      "color": "#4A3324FF",
+      "metallic": 0,
+      "smoothness": 0.14,
+      "emissive": 0
+    },
+    "Rubber": {
+      "color": "#181B22FF",
+      "metallic": 0.05,
+      "smoothness": 0.16,
+      "emissive": 0
+    },
+    "RubberKneeCap": {
+      "color": "#181B22FF",
+      "metallic": 0.05,
+      "smoothness": 0.16,
+      "emissive": 0
+    },
+    "Blade": {
+      "color": "#CFE2F5FF",
+      "metallic": 0.94,
+      "smoothness": 0.74,
+      "emissive": 0
+    }
+  }
+}
